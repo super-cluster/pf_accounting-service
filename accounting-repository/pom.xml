@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.insideall</groupId>
+        <artifactId>accounting-service</artifactId>
+        <version>0.0.1-SNAPSHOT</version>
+    </parent>
+
+    <artifactId>accounting-repository</artifactId>
+    <name>accounting-repository</name>
+    <description>Spring Data JPA repositories</description>
+
+    <dependencies>
+        <!-- Internal -->
+        <dependency>
+            <groupId>com.insideall</groupId>
+            <artifactId>accounting-entity</artifactId>
+        </dependency>
+
+        <!-- JPA (for JpaRepository) -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-data-jpa</artifactId>
+        </dependency>
+    </dependencies>
+
+</project>
